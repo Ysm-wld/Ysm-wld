@@ -1,9 +1,9 @@
 <picture>
   <source media="(max-width: 640px)" srcset="assets/hero/hero-mobile.jpg">
-  <img src="assets/hero/hero.jpg" width="100%" alt="Yasmin Walid Abou El-Saad, AI and Robotics Engineer. Perceive: computer vision and edge AI. Decide: machine learning and intelligent systems. Act: robotics and embedded hardware, shown on the wired IntelliGlove prototype.">
+  <img src="assets/hero/hero.jpg" width="100%" alt="Yasmin Walid Abou El-Saad, AI and Robotics Engineer. Perceive: computer vision and edge AI. Decide: machine learning and intelligent systems. Act: autonomous robotics and real-world systems, shown with a Dobot arm about to pick up a blue cube.">
 </picture>
 
-<sub>All three panels come from my projects: a road scene from <a href="https://github.com/Ysm-wld/traffic-sign-detection">traffic-sign-detection</a>, one hit and one miss; 22 simulated drones from <a href="https://github.com/Ysm-wld/swarmscout">swarmscout</a> choosing who reacts to a sighting; and the first <a href="https://github.com/Ysm-wld/IntelliGlove">IntelliGlove</a> prototype, a team build with flex sensors, a motion sensor and an ESP32.</sub>
+<sub>Perceive and Decide come from my projects: a road scene from <a href="https://github.com/Ysm-wld/traffic-sign-detection">traffic-sign-detection</a>, one hit and one miss, and 22 simulated drones from <a href="https://github.com/Ysm-wld/swarmscout">swarmscout</a> choosing who reacts to a sighting. Act shows a Dobot arm, a robot I have worked with; <a href="https://commons.wikimedia.org/wiki/File:Dobot-_A_Robot_arm.png">photo by DangerAlpha</a>, CC0.</sub>
 
 I build perception and decision systems, then measure where they break. My work runs from detectors and retrieval pipelines to a sensor glove and simulated drone swarms, and most of it starts with the same question: does this still work when the input is noisy, the hardware is small, or the answer isn't there?
 
