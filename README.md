@@ -1,175 +1,67 @@
-<!--
-  =========================================================================
-  README.md — GitHub profile for Yasmin Walid Abou Elsaad
-  =========================================================================
--->
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/hero/hero-mobile.jpg">
+  <img src="assets/hero/hero.jpg" width="100%" alt="Yasmin Walid Abou El-Saad, AI and Robotics Engineer. Perceive: computer vision and edge AI. Decide: machine learning and intelligent systems. Act: autonomous robotics and real-world systems.">
+</picture>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,100:161b22&height=150&section=header&text=Yasmin%20Walid%20Abou%20El-Saad&fontSize=48&fontColor=14B8A6&fontAlignY=42&desc=AI%20%2F%20Robotics%20Engineer&descAlignY=68&descColor=8b949e&descSize=22" />
-</p>
+<sub>The three panels are real output: a road scene from <a href="https://github.com/Ysm-wld/traffic-sign-detection">traffic-sign-detection</a>, one hit and one miss, then the same 22 drones from <a href="https://github.com/Ysm-wld/swarmscout">swarmscout</a> choosing who reacts to a sighting, and moving.</sub>
 
-<p align="center"><i>Building intelligent systems that perceive, decide, and act.</i></p>
+I build perception and decision systems, then measure where they break. My work runs from detectors and retrieval pipelines to a sensor glove and simulated drone swarms, and most of it starts with the same question: does this still work when the input is noisy, the hardware is small, or the answer isn't there?
 
-<p align="center">Computer Vision · Autonomous Robotics · Edge AI</p>
+- **First place, RoboCup@Home Egypt 2025**, with a home service robot built on ROS
+- **Co-author, [Benchmarking YOLOv8–YOLOv12 on Single-Board Computers](https://www.mdpi.com/2504-4990/8/7/204)**, MDPI *Machine Learning and Knowledge Extraction*, 2026
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Segoe+UI&size=15&pause=1400&color=5EEAD4&center=true&vCenter=true&width=600&lines=%F0%9F%A5%87+RoboCup%40Home+Egypt+2025+%E2%80%94+National+Champion;%F0%9F%93%84+Co-author%2C+peer-reviewed+edge-AI+research" alt="Typing SVG" />
-</p>
+[Email](mailto:yasmin.wld4@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/yasmin-walid) &nbsp;·&nbsp; [ORCID](https://orcid.org/0009-0003-9369-8515) &nbsp;·&nbsp; Alexandria, Egypt
 
-<p align="center">
-  <a href="mailto:yasmin.wld4@gmail.com">
-    <img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=14B8A6" alt="Email">
-  </a>
-  <a href="https://www.linkedin.com/in/yasmin-walid">
-    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=14B8A6" alt="LinkedIn">
-  </a>
-  <a href="https://www.mdpi.com/2504-4990/8/7/204">
-    <img src="https://img.shields.io/badge/Published%20Research-161B22?style=flat-square&logo=doi&logoColor=14B8A6" alt="Published Research">
-  </a>
-</p>
+## Selected work
 
-<p align="center" width="640">
-I'm an AI & Robotics Engineer interested in what happens when intelligence leaves the screen and has to operate in the real world. My work spans computer vision, autonomous robotics, multimodal AI, and edge deployment, from building robots that perceive and navigate physical environments to researching efficient AI for resource-constrained hardware. I enjoy working at the intersection of perception, decision-making, and action, where an algorithm has to do more than perform well on paper; it has to work.
-</p>
+<a href="https://github.com/Ysm-wld/swarmscout"><img src="assets/work/cover-swarmscout.png" width="100%" alt="swarmscout: when every drone reacts to a sighting, one is on the target 60 percent of the time; when only nearby drones react, 89 percent"></a>
 
-<p align="center">
-  <img src="assets/hero/signature.svg" width="80%" alt="Perceive, Understand, Decide, Act, Deploy pipeline" />
-</p>
-<p align="center"><sub style="color:#9CA3AF">Perceive the world, understand what matters, decide, act, and deploy the intelligence where it needs to run.</sub></p>
+**[swarmscout](https://github.com/Ysm-wld/swarmscout)** asks when a drone swarm should share what it sees. Broadcasting every sighting makes the swarm crowd onto old information. Six methods, 100 paired seeds, corrected significance tests, 104 tests.<br>
+<sub>Multi-agent simulation · particle swarm control · genetic tuning · Python</sub>
 
-## Selected Work
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<a href="https://github.com/Ysm-wld/IntelliGlove"><img src="assets/work/cover-intelliglove.jpg" width="100%" alt="IntelliGlove: the first glove prototype beside the mobile app in demo mode"></a>
 
-### 🤖 Autonomous Home Robot
-Full navigation stack for a home service robot — SLAM, ML-based path planning, and inverse kinematics driven by a real-time detection pipeline.
+**[IntelliGlove](https://github.com/Ysm-wld/IntelliGlove)** is a seven-person graduation project: a wearable for Arabic Sign Language letters, with the backend, mobile app and dashboard around it. The platform runs; connecting the live glove and the trained model is the remaining step, and the README says exactly what is missing.<br>
+<sub>ESP32 · flex sensors and IMU · Extra Trees · FastAPI · Flutter · PostgreSQL</sub>
 
-`ROS` `SLAM` `Path Planning` `Inverse Kinematics`
+<br>
 
-**🥇 1st Place — RoboCup@Home Egypt National Championship 2025**
+<a href="https://github.com/Ysm-wld/multimodal-rag-assistant"><img src="assets/work/cover-rag.png" width="100%" alt="RAG assistant: 28 percent correct without documents, 78 percent with the original retrieval, 90 percent with tuned retrieval"></a>
 
-</td>
-<td width="50%" valign="top">
+**[multimodal-rag-assistant](https://github.com/Ysm-wld/multimodal-rag-assistant)** answers from your own PDFs, audio and papers, and cites the page. It runs on Gemini or fully offline. The settings come from a 16-way ablation, and its weak spot, refusing unanswerable questions, is reported too.<br>
+<sub>FAISS · cross-encoder reranking · llama.cpp · LangChain · Streamlit</sub>
 
-### 🧤 IntelliGlove
-Wearable glove fusing flex-sensor and IMU data through an ML classifier to translate Arabic Sign Language into text and speech in real time.
+<br>
 
-`Flex Sensors` `IMU` `Sensor Fusion` `Embedded ML`
+<a href="https://github.com/Ysm-wld/traffic-sign-detection"><img src="assets/work/cover-traffic.jpg" width="100%" alt="Traffic-sign detection: average precision from 0 to 0.42 on a real road scene with one sign found and one missed"></a>
 
-[Repository →](https://github.com/Ysm-wld/IntelliGlove.git)
+**[traffic-sign-detection](https://github.com/Ysm-wld/traffic-sign-detection)** starts from a detector that found 0 of 852 signs. I traced the failure to three bugs, fixed them, then measured each stage to show that region proposals, not the classifier, set the limit.<br>
+<sub>OpenCV · PyTorch · hard-negative mining · GTSDB and GTSRB</sub>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### Also worth opening
 
-### 🎧 Multimodal AI
-Fuses a Vision Transformer, audio, and language models across concatenation, cross-attention, and late-fusion strategies — testing whether SimCLR pretraining improves downstream results.
-
-`Vision Transformer` `Whisper/Wav2Vec` `BERT/T5` `SimCLR`
-
-*Research / exploratory*
-
-</td>
-<td width="50%" valign="top">
-
-### 📱 Eduro
-Full-stack Flutter app pairing study automation with personalized AI guidance.
-
-`Flutter` `Dart`
-
-</td>
-</tr>
-</table>
-
-<br/>
+| Project | Why |
+|---|---|
+| [mcqgen](https://github.com/Ysm-wld/mcqgen) | Turns lecture notes into quizzes on a laptop CPU. Each fix is measured against a frozen baseline, and a second model checks the first. |
+| [NileOpt](https://github.com/Ysm-wld/NileOpt) | Turbine scheduling for the Aswan High Dam under a fixed water release. Built for AI Empower Egypt 2026. |
+| [pedestrian-classifier](https://github.com/Ysm-wld/pedestrian-classifier-transfer-learning) | Real people against statues and mannequins. A model 6.6× smaller comes statistically level with VGG16. |
 
 ## Research
 
-<table>
-<tr>
-<td width="14" style="background-color:#14B8A6;"></td>
-<td>
+<a href="https://github.com/Ysm-wld/YOLO-Edge-Device-Benchmarks"><img src="assets/work/cover-edge.png" width="100%" alt="Frames per second for YOLOv8 to v12 on Raspberry Pi 5, Jetson Nano and Jetson Orin Nano"></a>
 
-<sub><b>PUBLISHED · PEER-REVIEWED</b></sub>
+**[Benchmarking YOLOv8–YOLOv12 for Real-Time Object Detection on Single-Board Computers](https://www.mdpi.com/2504-4990/8/7/204)** · peer-reviewed, 2026 · [code and results](https://github.com/Ysm-wld/YOLO-Edge-Device-Benchmarks)<br>
+My part: literature review, data interpretation, visualization, review and editing.
 
-### Benchmarking YOLOv8–YOLOv12 for Real-Time Object Detection on Single-Board Computers
+In progress: a multimodal wearable dataset for Arabic Sign Language, extending IntelliGlove.
 
-*Machine Learning and Knowledge Extraction · 2026*
+## What I work with
 
-Benchmarks YOLOv8 through YOLOv12 across Raspberry Pi, NVIDIA Jetson, and LattePanda, evaluating FPS, mAP, RAM, and FLOPs for real-time edge deployment.
-
-**Contribution:** benchmark execution · data interpretation · results visualization · literature review
-
-<a href="https://www.mdpi.com/2504-4990/8/7/204"><img src="https://img.shields.io/badge/Read_the_Article-14B8A6?style=for-the-badge&logoColor=white" /></a>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-**Multimodal Wearable Dataset for Arabic Sign Language Recognition** — *in progress, extending IntelliGlove*
-
-<br/>
-
-## Engineering Stack
-
-**Perception & AI** — `Python` `Computer Vision` `OpenCV` `YOLOv8–v12` `PyTorch` `TensorFlow` `Transformers`<br/>
-**Robotics & Autonomy** — `ROS` `ROS2` `SLAM` `Autonomous Navigation` `Path Planning` `Obstacle Avoidance` `Inverse Kinematics`<br/>
-**Edge & Embedded** — `C/C++` `Arduino` `ESP32` `Jetson` `Raspberry Pi` `Embedded Systems` `Edge AI`<br/>
-**Systems & Tools** — `Linux` `Docker` `Git` `System Integration` `Model Deployment`
-
-<br/>
-
-## Currently Exploring
-
-- Uncertainty-aware perception, beyond raw confidence scores
-- On-device inference for multimodal / self-supervised models
-
-<br/>
-
-<details> <summary><b>Additional technical experience</b> — embedded systems, IoT & security</summary> <br/>
-
-### 🔌 Embedded & IoT
-
-Built sensor-driven ESP32 systems integrating LDR/PIR sensing, embedded data acquisition, and cloud telemetry through ThingSpeak.
-
-`ESP32` `Arduino` `LDR` `PIR` `IoT` `ThingSpeak`
-
-<br/>
-
-### 🤖 Robotics & Control
-
-Developed Arduino-based autonomous robots combining line following, ultrasonic obstacle detection, PWM motor control, and sensor-based navigation.
-
-**🥇 1st Place — College Line-Tracking Robot Competition**
-
-`Arduino` `C/C++` `PWM` `Ultrasonic Sensors` `Motor Control` `Obstacle Avoidance`
-
-<br/>
-
-### 🐧 Systems & Linux
-
-Hands-on Linux and Red Hat system administration alongside containerized development and robotics tooling.
-
-`Linux` `Red Hat` `Docker` `Git` `ROS CLI`
-
-<br/>
-
-### 🛡️ Security Engineering
-
-Architected and deployed a full SIEM/SOC pipeline integrating Wazuh, OpenSearch, Suricata, OpenEDR, MISP, and Shuffle for detection, threat intelligence, and automated incident response.
-
-`Wazuh` `OpenSearch` `Suricata` `OpenEDR` `MISP` `Shuffle`
-
-</details> 
-
-
-<br/>
-
-<p align="center">
-  <sub style="color:#9CA3AF">Alexandria, Egypt</sub>
-</p>
+| | | Where you can see it |
+|---|---|---|
+| **Perceive** | PyTorch, TensorFlow/Keras, OpenCV, YOLO | [detection](https://github.com/Ysm-wld/traffic-sign-detection), [classification](https://github.com/Ysm-wld/pedestrian-classifier-transfer-learning), [edge benchmarks](https://github.com/Ysm-wld/YOLO-Edge-Device-Benchmarks) |
+| **Decide** | Transformers, FAISS, llama.cpp, scikit-learn, evolutionary optimization | [RAG](https://github.com/Ysm-wld/multimodal-rag-assistant), [quiz generation](https://github.com/Ysm-wld/mcqgen), [swarm control](https://github.com/Ysm-wld/swarmscout) |
+| **Act** | ROS, SLAM, navigation, ESP32, Arduino | [glove hardware](https://github.com/Ysm-wld/IntelliGlove); the RoboCup robot code is not public |
+| **Build** | Python, C/C++, Linux, Git, pytest, GitHub Actions | every project above with a CI badge |
