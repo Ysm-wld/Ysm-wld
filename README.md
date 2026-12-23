@@ -1,9 +1,9 @@
 <picture>
   <source media="(max-width: 640px)" srcset="assets/hero/hero-mobile.jpg">
-  <img src="assets/hero/hero.jpg" width="100%" alt="Yasmin Walid Abou El-Saad, AI and Robotics Engineer. Perceive: computer vision and edge AI. Decide: machine learning and intelligent systems. Act: autonomous robotics and real-world systems.">
+  <img src="assets/hero/hero.jpg" width="100%" alt="Yasmin Walid Abou El-Saad, AI and Robotics Engineer. Perceive: computer vision and edge AI. Decide: machine learning and intelligent systems. Act: autonomous robotics and real-world systems, shown as a drawing of a wheeled service robot reaching for a cup.">
 </picture>
 
-<sub>The three panels are real output: a road scene from <a href="https://github.com/Ysm-wld/traffic-sign-detection">traffic-sign-detection</a>, one hit and one miss, then the same 22 drones from <a href="https://github.com/Ysm-wld/swarmscout">swarmscout</a> choosing who reacts to a sighting, and moving.</sub>
+<sub>Perceive and Decide are real output: a road scene from <a href="https://github.com/Ysm-wld/traffic-sign-detection">traffic-sign-detection</a>, one hit and one miss, and 22 drones from <a href="https://github.com/Ysm-wld/swarmscout">swarmscout</a> choosing who reacts to a sighting. Act is an illustration of a home service robot, not a photo of our RoboCup@Home robot.</sub>
 
 I build perception and decision systems, then measure where they break. My work runs from detectors and retrieval pipelines to a sensor glove and simulated drone swarms, and most of it starts with the same question: does this still work when the input is noisy, the hardware is small, or the answer isn't there?
 
