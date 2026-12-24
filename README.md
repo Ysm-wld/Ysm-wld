@@ -1,9 +1,9 @@
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/hero/pipeline-mobile.jpg">
-  <img src="assets/hero/pipeline.jpg" width="100%" alt="Yasmin Walid Abou El-Saad, AI and Robotics Engineer. Perceive, computer vision and edge AI: a no-entry sign is detected in a road scene. Decide, machine learning and intelligent systems: the detected sign and a blue cube are weighed against three actions, and pick cube is chosen with an example confidence of 0.91. Act, autonomous robotics and real-world systems: a robot arm reaches for the blue cube.">
+  <source media="(max-width: 640px)" srcset="assets/hero/capabilities-mobile.jpg">
+  <img src="assets/hero/capabilities.jpg" width="100%" alt="Yasmin Walid Abou El-Saad, AI and Robotics Engineer. Perceive, computer vision and edge AI: traffic signs detected in a road scene. Decide, machine learning and intelligent systems: a robot arm over a chessboard, with two pieces marked as options and one marked as chosen. Act, autonomous robotics and real-world systems: a robot arm about to pick up a blue cube.">
 </picture>
 
-<sub>A concept of how the three stages connect, not one deployed system. The road detections are real output from <a href="https://github.com/Ysm-wld/traffic-sign-detection">traffic-sign-detection</a>, one hit and one miss. The Decide scores are example values. The Dobot arm is a robot I have worked with; <a href="https://commons.wikimedia.org/wiki/File:Dobot-_A_Robot_arm.png">photo by DangerAlpha</a>, CC0.</sub>
+<sub>Three areas I work in, not one system. Perceive is real output from <a href="https://github.com/Ysm-wld/traffic-sign-detection">traffic-sign-detection</a>, one hit and one miss. Decide and Act are illustrative photos with my markings: chess robot by <a href="https://www.pexels.com/photo/robot-picking-a-chess-piece-8438957/">Pavel Danilyuk</a>, Dobot arm by <a href="https://commons.wikimedia.org/wiki/File:Dobot-_A_Robot_arm.png">DangerAlpha</a> (CC0).</sub>
 
 I build perception and decision systems, then measure where they break. My work runs from detectors and retrieval pipelines to a sensor glove and simulated drone swarms, and most of it starts with the same question: does this still work when the input is noisy, the hardware is small, or the answer isn't there?
 
